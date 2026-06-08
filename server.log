@@ -1,0 +1,104 @@
+
+> c--users-yarin-claude-project1@1.0.0 start
+> node server.js
+
+◇ injected env (2) from .env // tip: ⌘ suppress logs { quiet: true }
+
+========== ENVIRONMENT VARIABLES ==========
+OPENAI_API_KEY: sk-p...VGwA
+TELEGRAM_BOT_TOKEN: 8974...kfOs
+==========================================
+
+🚀 Server running on port 3000
+📡 Telegram bot is active
+SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\body-parser\lib\types\json.js:72:19)
+    at C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\raw-body\index.js:238:16)
+    at done (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:509:28)
+    at endReadableNT (node:internal/streams/readable:1729:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+[CHAT] User test_user_123: Tell me about Bujis Babkas...
+[OPENAI] Calling API with model: gpt-3.5-turbo, tokens: 50 (estimated)
+
+❌ [OPENAI ERROR]
+Error Type: insufficient_quota
+Error Code: insufficient_quota
+Error Message: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+API Error Details: {
+  "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+  "type": "insufficient_quota",
+  "param": null,
+  "code": "insufficient_quota"
+}
+Stack: Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+    at APIError.generate (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\openai\core\error.js:63:20)
+    at OpenAI.makeStatusError (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\openai\client.js:258:32)
+    at OpenAI.makeRequest (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\openai\client.js:452:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateResponse (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\server.js:125:22)
+    at async C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\server.js:239:22
+Chat API Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+Full error: RateLimitError: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+    at APIError.generate (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\openai\core\error.js:63:20)
+    at OpenAI.makeStatusError (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\openai\client.js:258:32)
+    at OpenAI.makeRequest (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\openai\client.js:452:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async generateResponse (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\server.js:125:22)
+    at async C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\server.js:239:22 {
+  status: 429,
+  headers: Headers {
+    date: 'Mon, 01 Jun 2026 06:42:35 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'content-length': '337',
+    connection: 'keep-alive',
+    'set-cookie': '__cf_bm=hKwZiwV2CEHjXhg0rBZnGWZxlrpBcpFD0WyLs1schRA-1780296155.819943-1.0.1.1-lWW4FTFKt7VrRVQBhKPQ3rSsdtAAqXRns_XHrb7A7uDysV2zLyLmW4O6D3_zsUpYbyNaKU6h14JLCz67FQ8PMZ03XcEMZvBn4OdIJBxWNFk8s6BbquzEZr7TLbwNNfoV; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Mon, 01 Jun 2026 07:12:35 GMT, _cfuvid=6BRvDr4nozoJkWi1s05n9Lmq5X3yv1gN2P2PGNzfb4E-1780296155.819943-1.0.1.1-8HeABySDtPnrH1Az8YJiZJOifVauVT6snwF81VgIYq4; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com',
+    'cf-ray': 'a04c3d3dda4309bb-HFA',
+    'cf-cache-status': 'DYNAMIC',
+    server: 'cloudflare',
+    'strict-transport-security': 'max-age=31536000; includeSubDomains; preload',
+    vary: 'Origin',
+    'access-control-expose-headers': 'CF-Ray, CF-Ray',
+    'x-content-type-options': 'nosniff',
+    'x-openai-proxy-wasm': 'v0.1',
+    'x-request-id': 'req_47af7edad7fc46d9aa7d2508fa24131b',
+    'alt-svc': 'h3=":443"; ma=86400'
+  },
+  requestID: 'req_47af7edad7fc46d9aa7d2508fa24131b',
+  error: {
+    message: 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.',
+    type: 'insufficient_quota',
+    param: null,
+    code: 'insufficient_quota'
+  },
+  code: 'insufficient_quota',
+  param: null,
+  type: 'insufficient_quota'
+}
+C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\telegraf\lib\core\network\client.js:315
+            throw new error_1.default(data, { method, payload });
+                  ^
+
+TelegramError: 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+    at Telegram.callApi (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\telegraf\lib\core\network\client.js:315:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async [Symbol.asyncIterator] (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\telegraf\lib\core\network\polling.js:30:33)
+    at async Polling.loop (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\telegraf\lib\core\network\polling.js:73:30)
+    at async Telegraf.launch (C:\Users\yarin\.claude\projects\C--Users-yarin-Claude-Project1\node_modules\telegraf\lib\telegraf.js:194:13) {
+  response: {
+    ok: false,
+    error_code: 409,
+    description: 'Conflict: terminated by other getUpdates request; make sure that only one bot instance is running'
+  },
+  on: {
+    method: 'getUpdates',
+    payload: { timeout: 50, offset: 0, allowed_updates: [] }
+  }
+}
+
+Node.js v24.15.0

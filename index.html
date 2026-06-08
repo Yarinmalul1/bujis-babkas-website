@@ -949,31 +949,6 @@
             font-style: italic;
         }
 
-        /* WhatsApp Button */
-        .whatsapp-btn {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 60px;
-            height: 60px;
-            background: #25D366;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 1.8rem;
-            cursor: pointer;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-            transition: all 0.3s ease;
-            z-index: 50;
-            text-decoration: none;
-        }
-
-        .whatsapp-btn:hover {
-            transform: scale(1.1) translateY(-5px);
-            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
-        }
 
         /* Responsive Design */
         @media (max-width: 768px) {
@@ -1489,10 +1464,6 @@
         </div>
     </div>
 
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/5012345678?text=Hi%20Buji!%20I%20have%20a%20question%20about%20my%20order" class="whatsapp-btn" title="Chat with Buji on WhatsApp" target="_blank">
-        <i class="fab fa-whatsapp"></i>
-    </a>
 
     <script>
         // ========== PAGE NAVIGATION ==========
@@ -1883,5 +1854,6 @@
             }
         });
     </script>
+    <script src="chat-widget.js"></script>
 </body>
 </html>
